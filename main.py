@@ -83,15 +83,15 @@ def build_graph():
     graph.add_node("retrieve_laws", node_retrieve_laws)
     graph.add_node("locate_forum", node_locate_forum)
     graph.add_node("explain", node_explain)
-    graph.add_node("checklist", node_checklist)
+    graph.add_node("checklist_node", node_checklist)
 
     graph.set_entry_point("normalize")
     graph.add_edge("normalize", "classify")
     graph.add_edge("classify", "retrieve_laws")
     graph.add_edge("retrieve_laws", "locate_forum")
     graph.add_edge("locate_forum", "explain")
-    graph.add_edge("explain", "checklist")
-    graph.add_edge("checklist", END)
+    graph.add_edge("explain", "checklist_node")
+    graph.add_edge("checklist_node", END)
 
     return graph.compile()
 
