@@ -20,7 +20,7 @@ Respond ONLY with valid JSON in the same structure as given, nothing else, no ma
     user_content = json.dumps(report, ensure_ascii=False)
 
     response = client.chat.completions.create(
-        model="llama-3.3-70b-versatile",
+        model="openai/gpt-oss-20b",
         messages=[
             {"role": "system", "content": system_prompt},
             {"role": "user", "content": user_content}
