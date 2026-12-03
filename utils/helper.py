@@ -87,7 +87,8 @@ def groq_chat(
     client: Groq,
     system_prompt: str,
     user_content: str,
-    model: str = "llama-3.3-70b-versatile",
+    model="openai/gpt-oss-120b"
+    #model: str = "llama-3.3-70b-versatile",
     temperature: float = 0.2,
     max_tokens: int = 400,
 ) -> str:
