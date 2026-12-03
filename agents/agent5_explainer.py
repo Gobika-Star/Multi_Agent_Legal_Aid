@@ -53,7 +53,7 @@ Respond ONLY in this exact JSON format, nothing else, no markdown, no backticks:
     user_content = f"User's situation: {normalized_query}\n\n{section_text}\n\nRelevant laws:\n{laws_text}"
 
     response = client.chat.completions.create(
-        model="llama-3.3-70b-versatile",
+         model="openai/gpt-oss-20b",
         messages=[
             {"role": "system", "content": system_prompt},
             {"role": "user", "content": user_content}
